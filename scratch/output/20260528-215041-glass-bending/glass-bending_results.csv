@@ -1,0 +1,3 @@
+video-name,is_valid,result.judge,result.score,result.detected_image_path,recipe-starttime,customer,unit,camera,glow-steps,discharge-starttime,pinup-sarttime,pinup-endtime,discharge-endtime,equipment,recipe-name,recipe-version,video-id,video_path,analysis_status
+2024-06-17_14-30-00.mp4,True,False,0.926,D:\Git\video-analyzer\scratch\detected_arcing.png,2024-06-17 14:30:00,AU-L6B,1,1,"[[5,12]]",22,24,26,28,eq1,Recipe1,v1.0,1,d:\Git\video-analyzer\scratch\test_videos\2024-06-17_14-30-00.mp4,success
+2024-06-17_15-00-00.mp4,True,True,0.825,D:\Git\video-analyzer\scratch\detected_arcing.png,2024-06-17 15:00:00,INX-T6,2,2,"[[6,15]]",26,38,45,48,eq2,Recipe2,v1.1,2,d:\Git\video-analyzer\scratch\test_videos\2024-06-17_15-00-00.mp4,success
